@@ -28,7 +28,7 @@ function sortear() {
             }
         }
         let divRes = document.getElementById('res');
-        divRes.innerHTML = res;
+        divRes.innerHTML = res.join(' - ');
     }
 }
 

@@ -7,25 +7,29 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Sorteador de Números</h1>
-    <div>
-        Quantos números a sortear? <input type="number"; id="quant"; name="quant">
-    </div>
-    <div>
-        Valor inicial: <input type="number"; id="num1"; name="num1">
-    </div>
-    <div>
-        Valor final: <input type="number"; id="num2"; name="num2">
-    </div>
-    <div>
-        <button onclick="sortear()">
-            Sortear
-        </button>
-        <button onclick="limpar()">
-            Limpar
-        </button>
-    </div>
-    <div id="res"></div>
+    <header>
+        <h1>Sorteador de Números</h1>
+    </header>
+    <section>
+        <div class="campo">
+            Quantos números a sortear? <input type="number" id="quant" name="quant">
+        </div>
+        <div class="campo">
+            Valor inicial: <input type="number" id="num1" name="num1">
+        </div>
+        <div class="campo">
+            Valor final: <input type="number" id="num2" name="num2">
+        </div>
+        <div class="botoes">
+            <button onclick="sortear()">
+                Sortear
+            </button>
+            <button class="btn-limpar" onclick="limpar()">
+                Limpar
+            </button>
+        </div>
+        <div id="res"></div>
+    </section>
     <script src="script.js"></script>
     <footer>
         <p>&copy; Lucas Vinícius</p>
