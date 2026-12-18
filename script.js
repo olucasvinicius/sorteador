@@ -31,3 +31,15 @@ function sortear() {
         divRes.innerHTML = res;
     }
 }
+
+function limpar() {
+    let quant = document.getElementById('quant');
+    let num1 = document.getElementById('num1');
+    let num2 = document.getElementById('num2');
+    let res = document.getElementById('res');
+
+    quant.value = "";
+    num1.value = "";
+    num2.value = "";
+    res.innerHTML = "";
+}
