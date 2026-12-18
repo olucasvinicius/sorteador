@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorteador de Números</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Sorteador de Números</h1>
+    <div id="quant">
+        Quantos números a sortear? <input type="number"; id="quant"; name="quant";>
+    </div>
+    <div id="num1">
+        Valor inicial: <input type="number"; id="num1"; name="num1";>
+    </div>
+    <div id="num2">
+        Valor final: <input type="number"; id="num2"; name="num2">
+    </div>
+    <div>
+        <button onclick="sortear()">
+            Sortear
+        </button>
+        <button onclick="limpar()">
+            Limpar
+        </button>
+    </div>
+    <div id="res"></div>
+    <script src="script.js"></script>
+    <footer>
+        <p>&copy; Lucas Vinícius</p>
+    </footer>
+</body>
+</html>
